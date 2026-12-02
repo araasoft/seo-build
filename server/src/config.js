@@ -10,6 +10,10 @@ export const countries = [
 ];
 
 export const defaultKeywords = [
+  "zyefton",
+  "zyefton softwares",
+  "zyefton pvt ltd",
+  "araa softwares",
   "software company",
   "web development company",
   "custom software development"
